@@ -1,0 +1,19 @@
+Proceso conversionDolares
+	
+//Escribir un algoritmo que permita convertir una cantidad expresada
+//en dólares a pesos. Se debe prever que el valor de conversión es
+//variable (y se ingresa por teclado).	
+	
+	Definir dolares, valorConversion, resultado como Real
+	
+	Escribir "Ingrese el valor en dólares a convertir"
+	Leer dolares
+	Escribir "Ingrese el valor de conversión"
+	Leer valorConversion
+	
+	resultado<-dolares * valorConversion 
+	
+	Escribir "Los ", dolares, " dolares es equivalente a: ", resultado, " pesos"
+	
+	
+FinProceso

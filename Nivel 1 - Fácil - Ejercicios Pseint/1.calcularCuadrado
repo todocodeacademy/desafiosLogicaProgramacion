@@ -1,0 +1,15 @@
+Proceso calcularCuadrado
+	
+	//1. Escribir un algoritmo que permita ingresar por teclado un número y
+	//escriba su cuadrado.
+	
+	Definir numero, cuadrado Como Real
+	Escribir "Ingrese el número para calcular el cuadrado"
+	Leer numero
+	
+	//cuadrado<- numero * numero
+	cuadrado<-numero^2
+	
+	Escribir "El cuadrado de ", numero, " es: ", cuadrado
+	
+FinProceso

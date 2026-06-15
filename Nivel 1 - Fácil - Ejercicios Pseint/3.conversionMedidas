@@ -1,0 +1,23 @@
+Proceso conversionMedidas
+	
+	//Realizar un algoritmo que permite realizar la conversión de una
+	//cantidad ingresada de metros a pies y pulgadas (al mismo tiempo).
+	
+	//1 metro = 39.3701 pulgadas
+	//1 metro = 3.28084 pies
+	
+	Definir metros, pies, pulgadas Como Real
+	
+	Escribir "Ingrese la cantidad de metros a convertir"
+	Leer metros
+	
+	pies <- metros * 3.28084
+	pulgadas <- metros * 39.3701
+	
+	Escribir "El equivalente de ", metros, "metros es igual a: "
+	Escribir pies, " pies"
+	Escribir pulgadas, " pulgadas"
+	
+	
+	
+FinProceso

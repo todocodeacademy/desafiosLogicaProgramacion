@@ -1,0 +1,42 @@
+Proceso facturaAgua
+	
+	//Realizar un algoritmo para calcular e informar el importe a abonar
+	//en una factura de consumo de agua. Los datos que se ingresan son el
+	//valor actual y el valor anterior del medidor del domicilio de un
+	//usuario. Para el cálculo se deberá considerar que los clientes abonan
+	//por metro cubico de agua consumida $1.32 USD, más un monto fijo
+	//mínimo de $ 20,37, más un 35% de impuestos. Analizar en detalle el
+	//enunciado y determinar la mejor forma de llevar a cabo el cálculo.
+	
+	// valor actual del medidor -
+	// valor anterior -
+	// precio por metro cúbico 1.32
+	// monto fijo de $20.37
+	// 35% impuestos
+	
+	Definir valorActual, valorAnterior, precioPorMetroCub, montoFijo, impuestos, total, consumo como Real
+	Definir valorConsumo como Real
+	
+	Escribir "Ingrese el valor actual del medidor"
+	Leer valorActual 
+	Escribir "Ingrese el valor anterior del medidor"
+	Leer valorAnterior 
+	Escribir "Ingrese el precio por metro cúbico"
+	Leer precioPorMetroCub
+	Escribir "Ingrese el monto fijo"
+	Leer montoFijo
+	Escribir "Ingrese el porcentaje de impuestos"
+	Leer impuestos
+	
+	//calcular el consumo de agua
+	consumo <- valorActual - valorAnterior
+	
+	//calculamos el valor del consumo
+	valorConsumo <- consumo * precioPorMetroCub
+	
+	//total
+	total <- ((valorConsumo + montoFijo) * (impuestos/100)) + (valorConsumo + montoFijo)
+	
+	Escribir "El total de la factura es de: ", total
+	
+FinProceso

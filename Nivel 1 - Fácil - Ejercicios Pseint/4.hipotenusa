@@ -1,0 +1,21 @@
+Proceso hipotenusa
+	
+// Escribir un algoritmo que permita calcular e imprimir su hipotenusa
+//	de un triángulo rectángulo dados los valores de sus catetos.
+//a. Fórmula de cálculo: h= raiz (a^2 + b^2)
+//	b. a y b son los catetos, h es la hipotenusa.	
+	
+	Definir a, b, h Como Real
+	
+	Escribir "Ingrese el cateto a del triángulo"
+	Leer a
+	Escribir "Ingrese el cateto b del triángulo"
+	Leer b
+	
+	h <- raiz(a^2+b^2)
+	
+	Escribir "La hipotenusa es: ", h
+	
+	
+	
+FinProceso

@@ -1,0 +1,27 @@
+Proceso asistencia
+	
+	// Para aprobar una materia en una universidad se exige un 75 % de
+	//asistencia como uno de los requisitos para regularizarla. Realice un
+	//algoritmo que calcule e informe el porcentaje alcanzado por un
+	//alumno ingresado por teclado. Analice el enunciado y determine que
+	//datos deberá ingresar para realizar el cálculo.	
+	
+	Definir asistencias, ausencias, totalClases, porcentaje como Real
+	
+	Escribir "Ingrese la cantidad de asistencias del alumno"
+	Leer asistencias
+	Escribir "Ingrese la cantidad de ausencias del alumno"
+	Leer ausencias
+	//Forma 1
+	//Escribir "Ingrese el total de clases"
+	//Leer total Clase
+	
+	//Forma 2
+	totalClases<-asistencias+ausencias
+	porcentaje<-(asistencias * 100)/totalClases
+	
+	Escribir "El porcentaje de asistencia es de: ", porcentaje
+	
+	
+	
+FinProceso

@@ -1,0 +1,94 @@
+Proceso sumaHoras
+//Desarrollar un algoritmo que permita realizar la suma de dos horas
+//distintas (HH, MM, SS). Para manipular dichas horas, se deben usar
+//ÚNICAMENTE variables de tipo numéricas enteras
+	
+	Definir h1, m1, s1 Como Entero	
+	Definir h2, m2, s2 Como Entero
+	Definir hr, mr, sr Como Entero
+	
+	//Ingresar los datos
+	//------------------Primera hora-------------------------
+	Escribir "Ingrese la primera hora (solo horas)"
+	Leer h1
+	
+	Mientras h1<0 o h1>23 Hacer
+		Escribir "Error, debe ser un valor entre 0 y 23"
+		Escribir "Ingrese la primera hora (solo horas)"
+		Leer h1
+	FinMientras
+	
+	Escribir "Ingrese los minutos de la primera hora (solo minutos)"
+	Leer m1
+	
+	Mientras m1<0 o m1>59 Hacer
+		Escribir "Error, debe ser un valor entre 0 y 59"
+		Escribir "Ingrese los minutos de la primera hora (solo minutos)"
+		Leer m1
+	FinMientras
+	
+	Escribir "Ingrese los segundos de la primera hora (solo segundos)"
+	Leer s1
+	
+	Mientras s1<0 o s1>59 Hacer
+		Escribir "Error, debe ser un valor entre 0 y 59"
+		Escribir "Ingrese los segundos de la primera hora (solo segundos)"
+		Leer s1
+	FinMientras
+	
+	
+	//--------------------Segunda hora-------------------------
+	Escribir "Ingrese la segunda hora (solo horas)"
+	Leer h2
+	
+	Mientras h2<0 o h2>23 Hacer
+		Escribir "Error, debe ser un valor entre 0 y 23"
+		Escribir "Ingrese la segunda hora (solo horas)"
+		Leer h2
+	FinMientras
+	
+	Escribir "Ingrese los minutos de la segunda hora (solo minutos)"
+	Leer m2
+	
+	Mientras m2<0 o m2>59 Hacer
+		Escribir "Error, debe ser un valor entre 0 y 59"
+		Escribir "Ingrese los minutos de la segunda hora (solo minutos)"
+		Leer m2
+	FinMientras
+	
+	
+	Escribir "Ingrese los segundos de la segunda hora (solo segundos)"
+	Leer s2
+	
+	Mientras s2<0 o s2>59 Hacer
+		Escribir "Error, debe ser un valor entre 0 y 59"
+		Escribir "Ingrese los segundos de la segunda hora (solo segundos)"
+		Leer s2
+	FinMientras
+	//-------------------------------------------------------------------------------
+	//Suma de las horas
+	
+	hr <- h1 + h2
+	mr <- m1 + m2
+	sr <- s1 + s2
+	
+	//ACARREO Segundos (60 segundos = 1 minuto -> tengo que sumar un minuto)
+	Si (sr>=60) Entonces
+		sr <- sr-60
+		mr <- mr + 1
+	FinSi	
+	
+	//ACARREO Minutos (60 minutos = 1 hora -> tengo que sumar una hora)
+	Si (mr>=60) Entonces
+		mr <- mr-60
+		hr <- hr + 1
+	FinSi	
+	
+	//ACARREO Horas (24 horas = 1 día -> tengo que restar 24)
+	Si (hr>=24) Entonces
+		hr <- hr-24
+	FinSi	
+	
+	Escribir "La suma de las horas es: ", hr, ":", mr, ":", sr
+	
+FinProceso
