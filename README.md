@@ -8,7 +8,7 @@ Todo el material es propiedad intelectual de la mencionada institución. En caso
 ## ¿Cómo usar este repositorio?
 
 Cada carpeta en contiene un ejercicio diferente o código implementado por clase. Se recomienda que sigas el orden de los ejercicios en base a lo que veas en el video explicativo del curso, ya que los mismos están diseñados para aumentar en dificultad progresivamente. 
-En caso de que se trata de un ejercicio, se sugiere intentar resolver el mismo por tu cuenta antes de revisar las soluciones que aquí se presentan para seguir ejercitando tu lógica de programación.
+En caso de que se trate de un ejercicio, se sugiere intentar resolver el mismo por tu cuenta antes de revisar las soluciones que aquí se presentan.
 
 
 ## Recursos Adicionales
