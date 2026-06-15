@@ -1,4 +1,4 @@
-# Material Introducción a la Inteligencia Artificial - TodoCode Academy
+# Desafíos de Lógica de Programación - TodoCode Academy
 Este repositorio contiene los ejercicios y materiales para practicar lógica de programación con cualquier lenguaje o pseudolenguaje desarrollados por la **[TodoCode Academy](https://todocodeacademy.com/)**.   
 Todo el material es propiedad intelectual de la mencionada institución. En caso de utilizar para fines educativos, por favor hacer la correspondiente mención. No se permite su uso para fines comerciales sin previa autorización.
 
